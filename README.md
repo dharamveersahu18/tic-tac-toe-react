@@ -1,4 +1,4 @@
-<img width="1807" height="948" alt="Screenshot 2026-07-04 215427" src="https://github.com/user-attachments/assets/a0ca1d2e-4ea5-4b74-9a34-fc10c05fee50" /># 🎮 React Tic-Tac-Toe
+# 🎮 React Tic-Tac-Toe
 
 A simple Tic-Tac-Toe game built with React where two players can play turn by turn. The game detects the winner, prevents invalid moves, and allows restarting the game.
 
