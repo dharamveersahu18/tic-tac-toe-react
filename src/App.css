@@ -1,0 +1,20 @@
+.square {
+  width: 60px;
+  height: 60px;
+  border: 2px solid black;
+  font-size: 24px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.board-row {
+  display: flex;
+}
+
+.status {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
