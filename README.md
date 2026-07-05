@@ -79,9 +79,6 @@ npm run dev
 
 
 
-```md
-![Game Screenshot](./screenshot.png)
-```
 
 ---
 
